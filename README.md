@@ -1,19 +1,14 @@
-# Sivadhaarshini S — Portfolio
+# Sivadharshini S – Portfolio
 
-A responsive, single-page portfolio website built with HTML, CSS and vanilla JavaScript.
+Responsive personal portfolio website for Sivadharshini S, Entry-Level Software Engineer.
 
-## Run locally
-Open `index.html` in a browser.
+## Files
+- `index.html` – portfolio website
+- `Sivadharshini-S-Resume.pdf` – downloadable resume linked from the home section
 
-## Deploy with GitHub Pages
-1. Create a GitHub repository (or open your existing portfolio repository).
-2. Upload `index.html` to the repository root.
-3. Open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-6. Open the published GitHub Pages URL after deployment completes.
+## Publish with GitHub Pages
+1. Upload all files in this folder to the root of your GitHub repository.
+2. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
+3. Save and wait for the deployment to finish.
 
-## Before publishing
-- Confirm the education dates and all resume details are current.
-- Add a GitHub profile URL if you want it displayed.
-- Add a project repository/demo URL only if it is publicly available.
+The Download Resume button downloads `Sivadharshini-S-Resume.pdf` from the same repository.
