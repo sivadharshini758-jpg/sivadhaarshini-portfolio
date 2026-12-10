@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080f1d">
+<meta name="description" content="Sivadhaarshini S — Entry-Level Software Engineer. Full-stack development with React, Java, SQL and Django REST Framework.">
+<title>Sivadhaarshini S | Software Engineer</title>
+<style>
+:root{--bg:#080f1d;--surface:#101b2d;--surface2:#14233a;--text:#eaf2ff;--muted:#a7b6cc;--accent:#78c8ff;--accent2:#b5e4ff;--line:rgba(164,204,239,.15);--shadow:0 18px 55px rgba(0,0,0,.24)}
+[data-theme="light"]{--bg:#f4f8fd;--surface:#fff;--surface2:#eaf4ff;--text:#13243a;--muted:#53657d;--accent:#168bd0;--accent2:#0878bb;--line:rgba(24,83,130,.15);--shadow:0 18px 55px rgba(35,75,110,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:1.1rem;font-weight:800;letter-spacing:.02em}.logo span{color:var(--accent)}
+.navlinks{display:flex;align-items:center;gap:25px;color:var(--muted);font-size:.9rem}
+.navlinks a:hover{color:var(--accent)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.theme-btn,.menu-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);width:40px;height:40px;border-radius:12px;cursor:pointer;font-size:1rem}
+.menu-btn{display:none}
+.hero{padding:112px 0 90px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;background:var(--accent);opacity:.10;filter:blur(100px);right:-120px;top:-130px;pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#5ce0a0;box-shadow:0 0 0 5px rgba(92,224,160,.12)}
+.hero h1{font-size:clamp(2.8rem,7vw,5.3rem);line-height:1.07;letter-spacing:-.055em;margin:22px 0 18px;max-width:850px}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:660px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:25px;color:var(--muted);font-size:.92rem}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:12px;font-weight:700;font-size:.92rem;border:1px solid var(--line);transition:.2s}
+.btn-primary{background:var(--accent);color:#061321;border-color:var(--accent)}
+.btn-secondary{background:var(--surface);color:var(--text)}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+section{padding:76px 0}
+.section-head{margin-bottom:32px}
+.kicker{color:var(--accent);font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.55rem);letter-spacing:-.035em;margin-top:7px}
+.section-sub{color:var(--muted);margin-top:8px;max-width:650px}
+.about-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:22px}
+.panel,.skill-card,.project-card,.edu-card,.info-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:27px;box-shadow:var(--shadow)}
+.panel p{color:var(--muted)}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{padding:20px;border-radius:15px;background:var(--surface2);border:1px solid var(--line)}
+.stat strong{display:block;font-size:1.7rem;color:var(--accent)}
+.stat small{color:var(--muted)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill-card h3{font-size:1.03rem;margin-bottom:15px}
+.tags{display:flex;flex-wrap:wrap;gap:9px}
+.tag{font-size:.83rem;padding:7px 11px;border-radius:9px;background:var(--surface2);color:var(--text);border:1px solid var(--line)}
+.project-card{padding:30px;position:relative}
+.project-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.project-card h3{font-size:1.45rem}
+.project-label{font-size:.78rem;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.project-card p{color:var(--muted);margin:15px 0}
+.project-card ul{padding-left:20px;color:var(--muted);display:grid;gap:9px}
+.project-card li::marker{color:var(--accent)}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.stack span{font-size:.78rem;color:var(--accent2);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.edu-card h3,.info-card h3{font-size:1.08rem}
+.edu-card p,.info-card p{color:var(--muted);margin-top:7px}
+.date{color:var(--accent)!important;font-size:.85rem;font-weight:700}
+.timeline{display:grid;gap:15px}
+.leadership-points{padding-left:19px;color:var(--muted);margin-top:12px}
+.leadership-points li{margin:7px 0}
+.contact-wrap{background:linear-gradient(135deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:24px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:24px}
+.contact-wrap p{color:var(--muted);margin-top:8px;max-width:570px}
+.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{gap:14px}.skills-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.container{width:min(100% - 32px,1120px)}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:18px 22px 22px;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero{padding:82px 0 65px}section{padding:58px 0}.skills-grid,.two-col{grid-template-columns:1fr}.contact-wrap{align-items:flex-start;flex-direction:column;padding:27px}.project-top{flex-direction:column}.hero-meta{gap:12px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#home">S<span>.</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle light and dark theme">☼</button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open navigation">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container">
+    <div class="eyebrow"><span class="dot"></span> Available for entry-level opportunities</div>
+    <h1>Hi, I'm <span>Sivadhaarshini.</span><br>Software Engineer</h1>
+    <p>Computer Science and Engineering student passionate about building practical, reliable full-stack web applications and solving problems through code.</p>
+    <div class="hero-meta">
+      <span>⌖ Chennai, Tamil Nadu</span>
+      <span>✉ sivadharshini758@gmail.com</span>
+      <span>✧ CGPA 8.88</span>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+      <a class="btn btn-secondary" href="mailto:sivadharshini758@gmail.com">Contact me</a>
+      <a class="btn btn-secondary" href="https://www.linkedin.com/in/sivadharshini-rajan-234015316" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">01 / About</div><h2>A little about me</h2><p class="section-sub">Focused on learning, building and growing as a software engineer.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I'm a Computer Science and Engineering student with hands-on experience developing full-stack web applications. I work with Java, SQL, React and Django REST Framework, and have a good understanding of object-oriented programming. I enjoy turning ideas into useful applications, learning new technologies and improving my engineering fundamentals. I'm seeking an entry-level Software Engineer opportunity where I can contribute, learn and grow.</p></div>
+      <div class="stat-grid">
+        <div class="stat"><strong>8.88</strong><small>CGPA</small></div>
+        <div class="stat"><strong>01</strong><small>Featured full-stack project</small></div>
+        <div class="stat"><strong>6+</strong><small>Core technologies</small></div>
+        <div class="stat"><strong>2027</strong><small>Expected graduation</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">02 / Toolkit</div><h2>Technical skills</h2><p class="section-sub">Technologies and tools used in learning and project development.</p></div>
+    <div class="skills-grid">
+      <div class="skill-card"><h3>Programming</h3><div class="tags"><span class="tag">Java</span><span class="tag">SQL</span></div></div>
+      <div class="skill-card"><h3>Frontend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">React</span></div></div>
+      <div class="skill-card"><h3>Backend</h3><div class="tags"><span class="tag">Django</span><span class="tag">Django REST Framework</span></div></div>
+      <div class="skill-card"><h3>Database</h3><div class="tags"><span class="tag">SQL Queries</span><span class="tag">Schema Design</span><span class="tag">SQLite</span></div></div>
+      <div class="skill-card"><h3>Authentication</h3><div class="tags"><span class="tag">JWT</span><span class="tag">Token-Based Authentication</span></div></div>
+      <div class="skill-card"><h3>Tools & Deployment</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Gunicorn</span><span class="tag">Nginx</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">03 / Selected work</div><h2>Featured project</h2><p class="section-sub">A full-stack application designed to simplify invoice and billing workflows.</p></div>
+    <article class="project-card">
+      <div class="project-top"><div><div class="project-label">Solo project · Full stack</div><h3>InvoiceOS</h3><p>Invoice & Billing Management System</p></div><span class="tag">Web Application</span></div>
+      <p>Architected and developed a full-stack invoice and billing application with a React frontend and Django REST Framework backend, maintaining a clear separation of concerns.</p>
+      <ul>
+        <li>Built a React 18 frontend integrated with a Django REST Framework API backend.</li>
+        <li>Implemented JWT-based stateless authentication using SimpleJWT, protected API endpoints and role-based access management through Django Admin.</li>
+        <li>Designed a relational SQLite database schema for invoices, client records, payment data and tax calculations.</li>
+        <li>Integrated SMTP email functionality to deliver invoices to clients and reduce manual billing effort.</li>
+        <li>Prepared cloud deployment using Railway, Gunicorn and Nginx; maintained source code with Git.</li>
+      </ul>
+      <div class="stack"><span>React 18</span><span>Django REST Framework</span><span>SQLite</span><span>JWT / SimpleJWT</span><span>SMTP</span><span>Gunicorn</span><span>Nginx</span><span>Git</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">04 / Education</div><h2>Academic background</h2></div>
+    <div class="timeline">
+      <div class="edu-card"><p class="date">2023 – 2027</p><h3>B.E. – Computer Science and Engineering</h3><p>New Prince Shri Bhavani College of Engineering and Technology · Chennai</p><p><strong>CGPA: 8.88</strong></p></div>
+      <div class="edu-card"><p class="date">2022 – 2023</p><h3>Higher Secondary Certificate (HSC)</h3><p>Christ King Girls Higher Secondary School</p><p><strong>Percentage: 69%</strong></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">05 / Beyond code</div><h2>Growth & leadership</h2></div>
+    <div class="two-col">
+      <div class="info-card"><h3>Professional development</h3><p>Practicing Data Structures & Algorithms to strengthen problem-solving and interview readiness. Deepening knowledge of OOP principles, system design basics and database design through structured self-study. Improving technical communication and whiteboard problem-solving through mock interviews and peer code reviews.</p></div>
+      <div class="info-card"><h3>Secretary – College Symposium</h3><p>Coordinated multi-track event planning and managed cross-functional team communication for successful symposium execution.</p><p>Demonstrated ownership, accountability and collaboration in a time-pressured environment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="container reveal">
+    <div class="section-head"><div class="kicker">06 / Credentials</div><h2>Certification & languages</h2></div>
+    <div class="two-col">
+      <div class="info-card"><h3>Certification</h3><p>Python for Data Science – NPTEL</p></div>
+      <div class="info-card"><h3>Languages</h3><div class="tags" style="margin-top:12px"><span class="tag">English</span><span class="tag">Tamil</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container reveal">
+    <div class="contact-wrap">
+      <div><div class="kicker">07 / Get in touch</div><h2>Let's build something meaningful.</h2><p>I'm interested in entry-level Software Engineer opportunities and opportunities to learn, contribute and grow with a team.</p></div>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:sivadharshini758@gmail.com">Email me ↗</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/sivadharshini-rajan-234015316" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Sivadhaarshini S. All rights reserved.</span><span>Designed with clarity & purpose.</span></div></footer>
+<script>
+const root=document.documentElement;
+const themeToggle=document.getElementById('themeToggle');
+const savedTheme=localStorage.getItem('portfolio-theme');
+if(savedTheme) root.setAttribute('data-theme',savedTheme);
+themeToggle.textContent=root.getAttribute('data-theme')==='light'?'☾':'☼';
+themeToggle.addEventListener('click',()=>{
+  const next=root.getAttribute('data-theme')==='light'?'dark':'light';
+  root.setAttribute('data-theme',next);
+  localStorage.setItem('portfolio-theme',next);
+  themeToggle.textContent=next==='light'?'☾':'☼';
+});
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
